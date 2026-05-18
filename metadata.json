@@ -1,0 +1,8 @@
+{
+  "name": "Modern Tech Portfolio",
+  "description": "A high-end, interactive portfolio for an AI & Blockchain Engineer, inspired by modern design trends with smooth animations and minimal aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
